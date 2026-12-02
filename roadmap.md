@@ -7,6 +7,6 @@
 - [ ] Projects: add Holographic Microplastic Image Classification (GitHub + Streamlit live demo); keep Myntra + AgriTech
 - [ ] Hackathons: add HackKronyX SmartMaint.AI, SIH 2024 Top 50/369, SIH 2023 finalist, Myntra Round 2
 - [ ] Education: new VIT Bhopal section
-- [ ] Resume button: wire to uploaded CV via Lovable Assets pointer
+- [x] Resume button: wire to uploaded CV via Lovable Assets pointer
 - [ ] Contact: add email, X, OnitIndia links
 - [ ] Confirm with user: Grownity.tech title/dates; Lakecity 8th place result

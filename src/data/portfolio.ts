@@ -1,4 +1,4 @@
-import resume from "@/assets/resume.pdf.asset.json";
+import resume from "@/assets/resume-current.pdf.asset.json";
 import figmaFood1 from "@/assets/figma-food-1.png";
 import figmaFood2 from "@/assets/figma-food-2.png";
 import figmaFood3 from "@/assets/figma-food-3.png";

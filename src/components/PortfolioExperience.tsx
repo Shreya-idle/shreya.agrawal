@@ -28,7 +28,7 @@ function useSpatialCapability(reducedMotion: boolean) {
 
     let cancelled = false;
     const enable = () => { if (!cancelled) setEnabled(true); };
-    if ("requestIdleCallback" in window) {
+    if (typeof window.requestIdleCallback === "function") {
       const idleId = window.requestIdleCallback(enable, { timeout: 1800 });
       return () => { cancelled = true; window.cancelIdleCallback(idleId); };
     }
