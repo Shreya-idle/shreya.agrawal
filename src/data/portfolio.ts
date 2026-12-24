@@ -1,4 +1,4 @@
-import resume from "@/assets/resume-current.pdf.asset.json";
+
 import figmaFood1 from "@/assets/figma-food-1.png";
 import figmaFood2 from "@/assets/figma-food-2.png";
 import figmaFood3 from "@/assets/figma-food-3.png";
@@ -74,7 +74,7 @@ export const portfolio: PortfolioContent = {
   contacts: [
     { label: "GitHub", value: "Shreya-idle", link: "https://github.com/Shreya-idle" }, { label: "LinkedIn", value: "shreya-agrawal4", link: "https://www.linkedin.com/in/shreya-agrawal4" }, { label: "LeetCode", value: "Shreya_Agrawal19", link: "https://leetcode.com/u/Shreya_Agrawal19/" }, { label: "CodeChef", value: "stiffen", link: "https://www.codechef.com/users/stiffen" }, { label: "X (Twitter)", value: "@agrawal_sh65899", link: "https://x.com/agrawal_sh65899" }, { label: "GeeksforGeeks", value: "agrawalshs1f1", link: "https://www.geeksforgeeks.org/profile/agrawalshs1f1" }, { label: "Pinterest", value: "agrawalshreya532", link: "https://in.pinterest.com/agrawalshreya532/" }, { label: "Email", value: "agrawalshreya532@gmail.com", link: "mailto:agrawalshreya532@gmail.com" },
   ],
-  resumeUrl: resume.url,
+  resumeUrl: "/resume.pdf",
   waypoints: [
     { id: "home", position: [0, 0.2, 7], target: [0, 0, 0], accent: "#c47b52" }, { id: "about", position: [2.8, 0.5, 6], target: [0, 0, 0], accent: "#8dd5d2" }, { id: "skills", position: [-2.8, 1.2, 6.5], target: [0, 0, 0], accent: "#c47b52" }, { id: "projects", position: [0, -1, 5.2], target: [0, 0, 0], accent: "#8dd5d2" }, { id: "experience", position: [3.4, -0.4, 7], target: [0, 0, 0], accent: "#c47b52" }, { id: "archive", position: [-3.2, 0.2, 7], target: [0, 0, 0], accent: "#8dd5d2" }, { id: "contact", position: [0, 2.2, 6], target: [0, 0, 0], accent: "#c47b52" },
   ],
